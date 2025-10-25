@@ -1,0 +1,15 @@
+C:\Users\tmash\OneDrive\Rust\hello-async\target\debug\deps\markup5ever-8781e63ef12271a4.d: C:\Users\tmash\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\markup5ever-0.12.1\lib.rs C:\Users\tmash\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\markup5ever-0.12.1\data\mod.rs C:\Users\tmash\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\markup5ever-0.12.1\interface\mod.rs C:\Users\tmash\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\markup5ever-0.12.1\interface\tree_builder.rs C:\Users\tmash\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\markup5ever-0.12.1\serialize.rs C:\Users\tmash\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\markup5ever-0.12.1\util\buffer_queue.rs C:\Users\tmash\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\markup5ever-0.12.1\util\smallcharset.rs C:\Users\tmash\OneDrive\Rust\hello-async\target\debug\build\markup5ever-45efe542e2721634\out/generated.rs C:\Users\tmash\OneDrive\Rust\hello-async\target\debug\build\markup5ever-45efe542e2721634\out/named_entities.rs
+
+C:\Users\tmash\OneDrive\Rust\hello-async\target\debug\deps\libmarkup5ever-8781e63ef12271a4.rmeta: C:\Users\tmash\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\markup5ever-0.12.1\lib.rs C:\Users\tmash\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\markup5ever-0.12.1\data\mod.rs C:\Users\tmash\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\markup5ever-0.12.1\interface\mod.rs C:\Users\tmash\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\markup5ever-0.12.1\interface\tree_builder.rs C:\Users\tmash\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\markup5ever-0.12.1\serialize.rs C:\Users\tmash\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\markup5ever-0.12.1\util\buffer_queue.rs C:\Users\tmash\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\markup5ever-0.12.1\util\smallcharset.rs C:\Users\tmash\OneDrive\Rust\hello-async\target\debug\build\markup5ever-45efe542e2721634\out/generated.rs C:\Users\tmash\OneDrive\Rust\hello-async\target\debug\build\markup5ever-45efe542e2721634\out/named_entities.rs
+
+C:\Users\tmash\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\markup5ever-0.12.1\lib.rs:
+C:\Users\tmash\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\markup5ever-0.12.1\data\mod.rs:
+C:\Users\tmash\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\markup5ever-0.12.1\interface\mod.rs:
+C:\Users\tmash\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\markup5ever-0.12.1\interface\tree_builder.rs:
+C:\Users\tmash\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\markup5ever-0.12.1\serialize.rs:
+C:\Users\tmash\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\markup5ever-0.12.1\util\buffer_queue.rs:
+C:\Users\tmash\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\markup5ever-0.12.1\util\smallcharset.rs:
+C:\Users\tmash\OneDrive\Rust\hello-async\target\debug\build\markup5ever-45efe542e2721634\out/generated.rs:
+C:\Users\tmash\OneDrive\Rust\hello-async\target\debug\build\markup5ever-45efe542e2721634\out/named_entities.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\tmash\\OneDrive\\Rust\\hello-async\\target\\debug\\build\\markup5ever-45efe542e2721634\\out
